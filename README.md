@@ -2,8 +2,7 @@
 
 Aplicação local para registrar e gerenciar os ensaios das bandas em um estúdio musical. O proprietário do estúdio usa a interface web para cadastrar, consultar, editar e excluir agendamentos, com validações que impedem horários sobrepostos.
 
-> **Status:** CRUD concluído. O sistema roda localmente em um único computador, para uso de uma única pessoa (o proprietário do estúdio). Não possui autenticação e não deve ser exposto à internet.
-
+> **Status:** CRUD concluído. O sistema roda localmente em um único computador, para uso de uma única pessoa (o proprietário do estúdio).
 ## Sumário
 
 1. [Funcionalidades](#funcionalidades)
